@@ -1,0 +1,11 @@
+plan:
+  order:
+    - read-hbase-rows
+  tasks:
+    read-hbase-rows:
+      enabled: true
+      hbase-table: "hbase-table"
+      hive-table: "hive-table"
+      hive-column: 'key'
+      limit: '100'
+      partitions-count: '2'

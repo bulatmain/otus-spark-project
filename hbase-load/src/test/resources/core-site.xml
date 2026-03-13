@@ -1,0 +1,10 @@
+<configuration>
+    <property>
+        <name>fs.file.impl</name>
+        <value>com.globalmentor.apache.hadoop.fs.BareLocalFileSystem</value>
+    </property>
+    <property>
+        <name>fs.AbstractFileSystem.file.impl</name>
+        <value>org.apache.hadoop.fs.local.BareStreamingLocalFileSystem</value>
+    </property>
+</configuration>

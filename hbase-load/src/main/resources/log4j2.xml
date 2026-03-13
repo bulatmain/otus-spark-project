@@ -1,0 +1,17 @@
+<Configuration>
+    <Appenders>
+        <Console>
+            <name>STDOUT</name>
+            <target>SYSTEM_OUT</target>
+            <PatternLayout>
+                <charset>UTF-8</charset>
+                <pattern>%d{ISO8601} [%t] %-5level %logger{36} - %msg %n</pattern>
+            </PatternLayout>
+        </Console>
+    </Appenders>
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="STDOUT"/>
+        </Root>
+    </Loggers>
+</Configuration>

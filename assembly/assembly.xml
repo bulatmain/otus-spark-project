@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assembly xmlns="http://maven.apache.org/plugins/maven-assembly-plugin/assembly/1.1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/plugins/maven-assembly-plugin/assembly/1.1.1 http://maven.apache.org/xsd/assembly-1.1.1.xsd">
+    <id>dist</id>
+    <formats>
+        <format>tar.gz</format>
+    </formats>
+    <includeBaseDirectory>false</includeBaseDirectory>
+    <fileSets>
+        <fileSet>
+            <directory>../workflow</directory>
+            <outputDirectory>hdfs/__OOZIEAPPDIR__/hbase-load/</outputDirectory>
+        </fileSet>
+        <fileSet>
+            <directory>../resources/hbase/</directory>
+            <outputDirectory>hbase</outputDirectory>
+        </fileSet>
+    </fileSets>
+    <files>
+        <file>
+            <source>../resources/ctl/ctl.json</source>
+            <outputDirectory>ctl/workflows/create</outputDirectory>
+        </file>
+        <file>
+            <source>../hbase-load/build/${buildJar}</source>
+            <outputDirectory>hdfs/__OOZIEAPPDIR__/hbase-load/</outputDirectory>
+            <destName>${finalJar}</destName>
+        </file>
+        <file>
+            <source>../resources/driver-vm-options</source>
+            <outputDirectory>hdfs/__OOZIEAPPDIR__/hbase-load/</outputDirectory>
+        </file>
+        <file>
+            <source>../resources/plan.yaml</source>
+            <outputDirectory>hdfs/__OOZIEAPPDIR__/hbase-load/</outputDirectory>
+        </file>
+    </files>
+</assembly>

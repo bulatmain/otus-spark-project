@@ -1,0 +1,16 @@
+/target/*
+/.idea/*
+/.sberstack/sberstack.properties
+/resources/hdfs/shell/.idea/*
+/resources/hdfs/shell/.sberstack/sberstack.properties
+temp
+dependency-reduced-pom.xml
+/.vscode/settings.json
+/bird-language/target/*
+/commons/target/*
+*/target/*
+*.iml
+/.vscode/launch.json
+/.gigaide/gigaide.properties
+core
+*/build/*
